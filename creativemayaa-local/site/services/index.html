@@ -246,6 +246,16 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 .cm-svc .cms-row__best strong{display:block;font-family:"Inter",sans-serif;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px;opacity:.75}
 .cm-svc .cms-row__note{font-family:"Newsreader",serif;font-style:italic;font-size:15px;line-height:1.5;margin:0 0 28px;opacity:.85}
 .cm-svc .cms-row__incl{margin-bottom:26px}
+
+/* offer upgrades */
+.cm-svc .cms-promises{list-style:none;margin:34px auto 0;padding:0;max-width:760px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;text-align:left}
+.cm-svc .cms-promises li{border-top:1px solid var(--cms-line);padding:16px 0 0;font-size:14px;line-height:1.6;color:var(--cms-brown)}
+.cm-svc .cms-promises strong{display:block;font-family:"Newsreader",serif;font-weight:400;font-size:20px;line-height:1.3;margin-bottom:6px}
+.cm-svc .cms-row__outcome{margin:6px 0 26px;padding:16px 0 0;border-top:1px solid rgba(62,41,34,.18);font-family:"Newsreader",serif;font-size:18px;line-height:1.5}
+.cm-svc .cms-row--feature .cms-row__outcome{border-color:rgba(248,244,237,.22)}
+.cm-svc .cms-row__outcome span{display:block;font-family:"Inter",sans-serif;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;margin-bottom:8px;opacity:.75}
+.cm-svc .cms-pkg__list li.cms-pkg__bonus{font-style:italic}
+@media (max-width:767px){.cm-svc .cms-promises{grid-template-columns:1fr}}
 /* 3b. essentials */
 .cm-svc .cms-essentials{background:var(--cms-white);padding:110px 0}
 .cm-svc .cms-essentials .cms-body{margin-bottom:12px}
@@ -379,6 +389,15 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
   .cm-svc .cms-compare__cta .cms-btn{width:100%}
 }
 </style>
+<style id="cm-topnav-css">.cm-topnav{display:none}
+@media (min-width:1025px){
+.cm-topnav{display:flex;align-items:center;gap:34px;margin-left:auto;font-family:"Inter",sans-serif}
+.cm-topnav a{font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--e-global-color-dd10148,#3E2922);text-decoration:none;padding:6px 0;border-bottom:1px solid transparent;transition:border-color .4s cubic-bezier(.16,1,.3,1)}
+.cm-topnav a:hover,.cm-topnav a:focus-visible,.cm-topnav a[aria-current="page"]{border-bottom-color:currentColor}
+.cm-topnav a.cm-topnav__cta{background:var(--e-global-color-dd10148,#3E2922);color:var(--e-global-color-text,#F8F4ED);padding:12px 20px;border:1px solid var(--e-global-color-dd10148,#3E2922);transition:opacity .4s cubic-bezier(.16,1,.3,1)}
+.cm-topnav a.cm-topnav__cta:hover,.cm-topnav a.cm-topnav__cta:focus-visible{opacity:.86}
+.elementor-location-header .elementor-element-d497746{display:none}
+}</style>
 </head>
 <body class="wp-singular page-template-default page page-id-45 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor theme-hello-elementor woocommerce-no-js theme-default elementor-default elementor-kit-8 elementor-page elementor-page-services cm-services-page">
 
@@ -430,7 +449,8 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 </script>
 				</div>
 				</div>
-				<div class="elementor-element elementor-element-d497746 elementor-view-default elementor-widget elementor-widget-icon" data-id="d497746" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<nav class="cm-topnav" aria-label="Main"><a href="/about/">About</a><a href="/services/" aria-current="page">Services</a><a href="/portfolio/">Portfolio</a><a href="/brand-kits/">Brand Kits</a><a href="/contact/">Contact</a><a class="cm-topnav__cta" href="https://calendly.com/creativemayaa/30min" target="_blank" rel="noopener">Book a call</a></nav>
+<div class="elementor-element elementor-element-d497746 elementor-view-default elementor-widget elementor-widget-icon" data-id="d497746" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
 				<div class="elementor-widget-container">
 							<div class="elementor-icon-wrapper">
 			<a class="elementor-icon" href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIyMjIiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D">
@@ -517,54 +537,26 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 						<p class="cms-eyebrow">Packages</p>
 						<h2 class="cms-h2">Choose your starting point</h2>
 						<p class="cms-body">Prices are starting points. You&rsquo;ll receive a fixed quote after your Walkthrough Call, before any work begins.</p>
+						<ul class="cms-promises">
+							<li><strong>Strategy sign-off</strong> You approve the strategy before any design begins, so nothing is designed on a guess.</li>
+							<li><strong>Two projects a month</strong> We take on two brand projects a month, so yours gets our full attention.</li>
+						</ul>
 					</div>
 
 					<div class="cms-rows">
-						<!-- The Framework -->
-						<article class="cms-row cms-row--feature" aria-labelledby="pkg-framework">
-							<div class="cms-row__media">
-								<img src="../wp-content/uploads/2026/11/services/pkg-framework-900.webp" srcset="../wp-content/uploads/2026/11/services/pkg-framework-900.webp 900w, ../wp-content/uploads/2026/11/services/pkg-framework-1300.webp 1081w" sizes="(max-width: 1024px) 100vw, 50vw" width="900" height="1125" alt="A full stationery suite with patterned envelopes and cards" loading="lazy" decoding="async">
-							</div>
-							<div class="cms-row__body cms-reveal">
-								<p class="cms-pkg__badge">Our signature</p>
-								<p class="cms-num">01 &middot; Brand Strategy &amp; Identity</p>
-								<h3 class="cms-pkg__name" id="pkg-framework">The Framework</h3>
-								<p class="cms-pkg__tag">A clear foundation. A distinctive identity. A brand designed to grow with you.</p>
-								<p class="cms-row__desc">For founders who are ready to build or refine their brand with greater clarity and intention.</p>
-								<p class="cms-row__desc">We begin by understanding your business, audience and positioning before developing a visual identity that brings everything together.</p>
-								<dl class="cms-row__meta">
-									<div><dt>Starting at</dt><dd>$3,000</dd></div>
-									<div><dt>Typical timeline</dt><dd>4&ndash;6 weeks</dd></div>
-								</dl>
-								<details class="cms-row__incl">
-									<summary>What&rsquo;s included</summary>
-									<ul class="cms-pkg__list">
-										<li>Brand discovery and strategy session</li>
-										<li>Audience and competitor review</li>
-										<li>Brand positioning and messaging direction</li>
-										<li>Two creative directions</li>
-										<li>Refined logo suite</li>
-										<li>Colour palette and typography system</li>
-										<li>Supporting brand pattern</li>
-										<li>Brand guidelines and final identity files</li>
-									</ul>
-								</details>
-								<p class="cms-row__best"><strong>Best for</strong> Businesses launching with intention or established brands preparing for their next chapter.</p>
-								<a class="cms-btn cms-btn--light" href="https://calendly.com/creativemayaa/30min" target="_blank" rel="noopener">Enquire about The Framework <span aria-hidden="true">&rarr;</span></a>
-							</div>
-						</article>
-
 						<!-- The Residence -->
-						<article class="cms-row cms-row--flip" aria-labelledby="pkg-residence">
+						<article class="cms-row cms-row--feature" aria-labelledby="pkg-residence">
 							<div class="cms-row__media">
 								<img src="../wp-content/uploads/2026/11/services/pkg-residence-900.webp" srcset="../wp-content/uploads/2026/11/services/pkg-residence-900.webp 900w, ../wp-content/uploads/2026/11/services/pkg-residence-1300.webp 1300w" sizes="(max-width: 1024px) 100vw, 50vw" width="900" height="1260" alt="A custom website shown on a laptop" loading="lazy" decoding="async">
 							</div>
 							<div class="cms-row__body cms-reveal">
-								<p class="cms-num">02 &middot; Brand Identity &amp; Website</p>
+								<p class="cms-pkg__badge">Most complete</p>
+								<p class="cms-num">01 &middot; Brand Identity &amp; Website</p>
 								<h3 class="cms-pkg__name" id="pkg-residence">The Residence</h3>
 								<p class="cms-pkg__tag">Your brand and its digital home, designed to work together.</p>
 								<p class="cms-row__desc">For businesses ready to create a cohesive experience from their visual identity to their online presence.</p>
 								<p class="cms-row__desc">We develop your brand foundation and translate it into a thoughtfully designed website that communicates clearly, reflects your positioning and supports your business goals.</p>
+								<p class="cms-row__outcome"><span>What changes</span>A brand and website that do the explaining for you, so the right clients arrive already understanding your value.</p>
 								<dl class="cms-row__meta">
 									<div><dt>Starting at</dt><dd>$6,500</dd></div>
 									<div><dt>Typical timeline</dt><dd>8&ndash;10 weeks</dd></div>
@@ -580,25 +572,28 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 										<li>Contact form and standard integrations</li>
 										<li>Foundational SEO setup</li>
 										<li>Launch, handover and 14 days of bug-fix support</li>
+										<li class="cms-pkg__bonus">Launch bonus: a Canva launch kit of branded Instagram post and story templates</li>
+										<li class="cms-pkg__bonus">Launch bonus: social-ready mockups for your brand announcement</li>
 									</ul>
 								</details>
-								<p class="cms-row__best"><strong>Best for</strong> Service-based businesses looking for a complete brand and website experience.</p>
+								<p class="cms-row__best"><strong>Best for</strong> Service-based founders, studios and practices that want their brand and website to work as one, from first impression to enquiry.</p>
 								<p class="cms-row__note">Ecommerce and bespoke website development are quoted separately.</p>
-								<a class="cms-btn" href="https://calendly.com/creativemayaa/30min" target="_blank" rel="noopener">Enquire about The Residence <span aria-hidden="true">&rarr;</span></a>
+								<a class="cms-btn cms-btn--light" href="https://calendly.com/creativemayaa/30min" target="_blank" rel="noopener">Enquire about The Residence <span aria-hidden="true">&rarr;</span></a>
 							</div>
 						</article>
 
 						<!-- The Vessel -->
-						<article class="cms-row cms-row--alt" aria-labelledby="pkg-vessel">
+						<article class="cms-row cms-row--flip" aria-labelledby="pkg-vessel">
 							<div class="cms-row__media">
 								<img src="../wp-content/uploads/2026/11/services/vessel-tube-900.webp" srcset="../wp-content/uploads/2026/11/services/vessel-tube-900.webp 900w, ../wp-content/uploads/2026/11/services/vessel-tube-1300.webp 1300w" sizes="(max-width: 1024px) 100vw, 50vw" width="900" height="1260" alt="Skincare tube packaging designed by Creative Mayaa Studio" loading="lazy" decoding="async">
 							</div>
 							<div class="cms-row__body cms-reveal">
-								<p class="cms-num">03 &middot; Brand Identity &amp; Packaging</p>
+								<p class="cms-num">02 &middot; Brand Identity &amp; Packaging</p>
 								<h3 class="cms-pkg__name" id="pkg-vessel">The Vessel</h3>
 								<p class="cms-pkg__tag">An identity that feels as considered as the product itself.</p>
 								<p class="cms-row__desc">For product-led businesses looking to create a distinctive brand presence, from their visual identity to the packaging customers experience firsthand.</p>
 								<p class="cms-row__desc">We combine strategy, identity design and packaging to create a cohesive expression of your brand.</p>
+								<p class="cms-row__outcome"><span>What changes</span>Packaging that feels as considered as what&rsquo;s inside, so customers trust the price before they&rsquo;ve tried the product.</p>
 								<dl class="cms-row__meta">
 									<div><dt>Starting at</dt><dd>$5,000</dd></div>
 									<div><dt>Typical timeline</dt><dd>6&ndash;8 weeks</dd></div>
@@ -613,6 +608,8 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 										<li>Print-ready artwork</li>
 										<li>Two packaging mockups</li>
 										<li>One production-artwork correction round</li>
+										<li class="cms-pkg__bonus">Launch bonus: a Canva launch kit of branded Instagram post and story templates</li>
+										<li class="cms-pkg__bonus">Launch bonus: social-ready mockups for your brand announcement</li>
 									</ul>
 								</details>
 								<p class="cms-row__best"><strong>Best for</strong> Beauty, wellness, lifestyle and other product-based businesses preparing to launch or refine their packaging.</p>
@@ -620,20 +617,47 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 								<a class="cms-btn" href="https://calendly.com/creativemayaa/30min" target="_blank" rel="noopener">Enquire about The Vessel <span aria-hidden="true">&rarr;</span></a>
 							</div>
 						</article>
+
+						<!-- The Framework -->
+						<article class="cms-row cms-row--alt" aria-labelledby="pkg-framework">
+							<div class="cms-row__media">
+								<img src="../wp-content/uploads/2026/11/services/pkg-framework-900.webp" srcset="../wp-content/uploads/2026/11/services/pkg-framework-900.webp 900w, ../wp-content/uploads/2026/11/services/pkg-framework-1300.webp 1081w" sizes="(max-width: 1024px) 100vw, 50vw" width="900" height="1125" alt="A full stationery suite with patterned envelopes and cards" loading="lazy" decoding="async">
+							</div>
+							<div class="cms-row__body cms-reveal">
+								<p class="cms-pkg__badge">Our signature</p>
+								<p class="cms-num">03 &middot; Brand Strategy &amp; Identity</p>
+								<h3 class="cms-pkg__name" id="pkg-framework">The Framework</h3>
+								<p class="cms-pkg__tag">A clear foundation. A distinctive identity. A brand designed to grow with you.</p>
+								<p class="cms-row__desc">For founders who are ready to build or refine their brand with greater clarity and intention.</p>
+								<p class="cms-row__desc">We begin by understanding your business, audience and positioning before developing a visual identity that brings everything together.</p>
+								<p class="cms-row__outcome"><span>What changes</span>Clarity on who you serve and why they should choose you, and an identity that looks like the business you&rsquo;re building, not the one you started.</p>
+								<dl class="cms-row__meta">
+									<div><dt>Starting at</dt><dd>$3,000</dd></div>
+									<div><dt>Typical timeline</dt><dd>4&ndash;6 weeks</dd></div>
+								</dl>
+								<details class="cms-row__incl">
+									<summary>What&rsquo;s included</summary>
+									<ul class="cms-pkg__list">
+										<li>Brand discovery and strategy session</li>
+										<li>Audience and competitor review</li>
+										<li>Brand positioning and messaging direction</li>
+										<li>Two creative directions</li>
+										<li>Refined logo suite</li>
+										<li>Colour palette and typography system</li>
+										<li>Supporting brand pattern</li>
+										<li>Brand guidelines and final identity files</li>
+										<li class="cms-pkg__bonus">Launch bonus: a Canva launch kit of branded Instagram post and story templates</li>
+										<li class="cms-pkg__bonus">Launch bonus: social-ready mockups for your brand announcement</li>
+									</ul>
+								</details>
+								<p class="cms-row__best"><strong>Best for</strong> Founders in beauty, wellness, lifestyle, interiors and hospitality who are launching, or whose brand no longer reflects the quality of their work.</p>
+								<a class="cms-btn" href="https://calendly.com/creativemayaa/30min" target="_blank" rel="noopener">Enquire about The Framework <span aria-hidden="true">&rarr;</span></a>
+							</div>
+						</article>
 					</div>
 				</section>
 
-				<!-- ============ 3b. THE ESSENTIALS ============ -->
-				<section class="cms-essentials">
-					<div class="cms-wrap cms-center cms-reveal">
-						<p class="cms-eyebrow">The Essentials</p>
-						<h2 class="cms-h2">Looking for something more focused?</h2>
-						<p class="cms-body">Not every business needs a complete brand experience.</p>
-						<p class="cms-body">For founders who need a smaller visual foundation, we also offer The Essentials, a focused brand identity package starting at $1,800.</p>
-						<p class="cms-body">Ask us about availability during your Walkthrough Call.</p>
-						<a class="cms-link" href="https://calendly.com/creativemayaa/30min" target="_blank" rel="noopener">Book a walkthrough call <span aria-hidden="true">&rarr;</span></a>
-					</div>
-				</section>
+				
 
 				<!-- ============ 4. COMPARE ============ -->
 				<section class="cms-compare" aria-labelledby="cms-compare-title">
@@ -654,7 +678,7 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 									</tr>
 								</thead>
 								<tbody>
-									<tr><th scope="row">Best for</th><td>Launching with intention, or preparing for a next chapter</td><td>Service-based businesses wanting brand + website</td><td>Product-based businesses launching or refining packaging</td></tr>
+									<tr><th scope="row">Best for</th><td>Beauty, wellness, lifestyle, interiors &amp; hospitality founders launching or refining their brand</td><td>Service-based businesses wanting brand + website</td><td>Product-based businesses launching or refining packaging</td></tr>
 									<tr class="cms-table__price"><th scope="row">Starting at</th><td>$3,000</td><td>$6,500</td><td>$5,000</td></tr>
 									<tr><th scope="row">Typical timeline</th><td>4&ndash;6 weeks</td><td>8&ndash;10 weeks</td><td>6&ndash;8 weeks</td></tr>
 									<tr><th scope="row">Discovery &amp; strategy</th><td>Brand discovery + strategy session</td><td><span class="cms-yes">Included</span></td><td><span class="cms-yes">Included</span></td></tr>
@@ -665,6 +689,7 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 									<tr><th scope="row">Colour &amp; typography</th><td>Colour palette + typography system</td><td><span class="cms-yes">Included</span></td><td><span class="cms-yes">Included</span></td></tr>
 									<tr><th scope="row">Brand pattern</th><td>Supporting brand pattern</td><td><span class="cms-yes">Included</span></td><td><span class="cms-yes">Included</span></td></tr>
 									<tr><th scope="row">Guidelines &amp; files</th><td>Brand guidelines + final identity files</td><td><span class="cms-yes">Included</span></td><td><span class="cms-yes">Included</span></td></tr>
+									<tr><th scope="row">Launch bonuses</th><td>Canva launch kit + announcement mockups</td><td><span class="cms-yes">Included</span></td><td><span class="cms-yes">Included</span></td></tr>
 									<tr><th scope="row">Website</th><td class="cms-no"><span aria-hidden="true">&mdash;</span><span class="cms-sr">Not included</span></td><td>Strategy + page planning, up to five pages, custom responsive design, development on an agreed platform, contact form + standard integrations, foundational SEO</td><td class="cms-no"><span aria-hidden="true">&mdash;</span><span class="cms-sr">Not included</span></td></tr>
 									<tr><th scope="row">Packaging</th><td class="cms-no"><span aria-hidden="true">&mdash;</span><span class="cms-sr">Not included</span></td><td class="cms-no"><span aria-hidden="true">&mdash;</span><span class="cms-sr">Not included</span></td><td>Discovery + product review, one primary design, two variant adaptations, print-ready artwork, two mockups, one production-artwork correction round</td></tr>
 									<tr><th scope="row">After launch</th><td class="cms-no"><span aria-hidden="true">&mdash;</span><span class="cms-sr">Not included</span></td><td>Launch, handover + 14 days of bug-fix support</td><td class="cms-no"><span aria-hidden="true">&mdash;</span><span class="cms-sr">Not included</span></td></tr>
@@ -726,7 +751,7 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 							</figure>
 							<figure class="cms-quote cms-reveal">
 								<blockquote><p>&ldquo;From the very beginning, she took the time to truly understand my vision, values, and the feeling I wanted my brand to evoke. She has an incredible ability to translate ideas and emotions into beautiful, cohesive design.&rdquo;</p></blockquote>
-								<figcaption><span class="cms-quote__name">Taissa Oliviera</span><span class="cms-quote__role">Kore Collective</span></figcaption>
+								<figcaption><span class="cms-quote__name">Taissa Oliveira</span><span class="cms-quote__role">Kore Collective</span></figcaption>
 							</figure>
 							<figure class="cms-quote cms-reveal">
 								<blockquote><p>&ldquo;Mayaa did an incredible job on our company rebrand. She carefully listened to our requests, was responsive to feedback, and used her creative talents to develop a fresh, modern brand identity that resonated strongly with our leadership team.&rdquo;</p></blockquote>

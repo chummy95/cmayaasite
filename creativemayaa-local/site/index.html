@@ -156,6 +156,78 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 <link rel="icon" href="wp-content/uploads/2025/01/cropped-Artboard-22-1-192x192.png" sizes="192x192" />
 <link rel="apple-touch-icon" href="wp-content/uploads/2025/01/cropped-Artboard-22-1-180x180.png" />
 <meta name="msapplication-TileImage" content="https://creativemayaa.com/wp-content/uploads/2025/01/cropped-Artboard-22-1-270x270.png" />
+<style id="cm-home-css">
+/* Homepage — Creative Mayaa Studio. Same tokens as the Services page. */
+.cm-home{--h-brown:var(--e-global-color-dd10148,#3E2922);--h-cream:var(--e-global-color-text,#F8F4ED);--h-taupe:var(--e-global-color-accent,#B1A493);--h-sand:#E8DFD3;--h-line:rgba(62,41,34,.15);color:var(--h-brown);font-family:"Instrument Sans",sans-serif;overflow-x:clip}
+.cm-home *,.cm-home *::before,.cm-home *::after{box-sizing:border-box}
+.cm-home .h-wrap{max-width:1240px;margin:0 auto;padding:0 32px}
+.cm-home .h-eyebrow{font-family:"Inter",sans-serif;font-size:11px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;margin:0 0 26px}
+.cm-home .h-serif{font-family:"Romie Regular",serif;font-weight:400;margin:0}
+.cm-home .h-body{font-size:16px;line-height:1.75;margin:0 0 18px;max-width:520px}
+.cm-home .h-btn{display:inline-flex;gap:12px;align-items:center;justify-content:center;background:var(--h-brown);color:var(--h-cream);border:1px solid var(--h-brown);font-family:"Inter",sans-serif;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;padding:15px 26px;transition:opacity .4s cubic-bezier(.16,1,.3,1),background-color .4s cubic-bezier(.16,1,.3,1),color .4s cubic-bezier(.16,1,.3,1)}
+.cm-home .h-btn:hover,.cm-home .h-btn:focus-visible{opacity:.86;color:var(--h-cream)}
+.cm-home .h-btn--outline{background:transparent;color:var(--h-brown)}
+.cm-home .h-btn--outline:hover,.cm-home .h-btn--outline:focus-visible{background:var(--h-brown);color:var(--h-cream);opacity:1}
+.cm-home .h-link{display:inline-flex;gap:10px;align-items:center;font-family:"Inter",sans-serif;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--h-brown);text-decoration:none;border-bottom:1px solid transparent;padding-bottom:3px;transition:border-color .4s cubic-bezier(.16,1,.3,1)}
+.cm-home .h-link:hover,.cm-home .h-link:focus-visible{border-bottom-color:currentColor;color:var(--h-brown)}
+.cm-home .h-actions{display:flex;flex-wrap:wrap;gap:20px 30px;align-items:center;margin-top:34px}
+
+/* hero */
+.cm-home.h-hero{background:var(--h-cream);padding:72px 0 96px}
+.cm-home .h-hero__grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:end}
+.cm-home .h-hero__title{font-size:clamp(56px,7.6vw,118px);line-height:.95;letter-spacing:-.03em;margin-bottom:36px}
+.cm-home .h-hero__title span{display:block;font-size:.5em;line-height:1.1;letter-spacing:-.015em;color:#8C7E6B;margin-top:.35em}
+.cm-home .h-hero__media{position:relative;margin:0}
+.cm-home .h-hero__media img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.cm-home .h-hero__media figcaption{font-family:"Inter",sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;margin-top:14px;opacity:.75}
+.cm-home .h-trust{margin:44px 0 0;padding-top:22px;border-top:1px solid var(--h-line);font-size:14px;line-height:1.6;max-width:520px}
+.cm-home .h-trust strong{font-weight:500}
+
+/* services teaser */
+.cm-home.h-services{background:#fff;padding:110px 0}
+.cm-home .h-services__head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:24px;margin-bottom:56px}
+.cm-home .h-services__head .h-serif{font-size:clamp(34px,3.6vw,52px);line-height:1.08;letter-spacing:-.015em;max-width:640px}
+.cm-home .h-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--h-line)}
+.cm-home .h-card{display:flex;flex-direction:column;padding:34px 34px 38px;border-left:1px solid var(--h-line);color:var(--h-brown);text-decoration:none;transition:background-color .5s cubic-bezier(.16,1,.3,1)}
+.cm-home .h-card:first-child{border-left:0;padding-left:0}
+.cm-home .h-card:hover,.cm-home .h-card:focus-visible{background:var(--h-cream);color:var(--h-brown)}
+.cm-home .h-card__num{font-family:"Inter",sans-serif;font-size:11px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--h-taupe);margin:0 0 26px}
+.cm-home .h-card__name{font-size:34px;line-height:1.1;margin-bottom:12px}
+.cm-home .h-card__line{font-size:15px;line-height:1.7;margin:0 0 30px;flex:1}
+.cm-home .h-card__price{font-family:"Inter",sans-serif;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;display:flex;justify-content:space-between;align-items:center;margin:0}
+
+/* closing CTA */
+.cm-home.h-cta{background:var(--h-sand);padding:120px 0}
+.cm-home .h-cta__grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:end}
+.cm-home .h-cta .h-serif{font-size:clamp(38px,4.4vw,64px);line-height:1.05;letter-spacing:-.02em}
+
+/* reveal */
+.cm-home .h-reveal{opacity:0;transform:translateY(18px);transition:opacity 1.1s cubic-bezier(.16,1,.3,1),transform 1.1s cubic-bezier(.16,1,.3,1);transition-delay:var(--d,0ms)}
+.cm-home .h-reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.cm-home .h-reveal{opacity:1;transform:none;transition:none}}
+
+@media (max-width:1024px){
+  .cm-home .h-hero__grid,.cm-home .h-cta__grid{grid-template-columns:1fr;gap:44px}
+  .cm-home.h-hero{padding:48px 0 72px}
+  .cm-home .h-cards{grid-template-columns:1fr}
+  .cm-home .h-card,.cm-home .h-card:first-child{border-left:0;border-bottom:1px solid var(--h-line);padding:30px 0}
+}
+@media (max-width:767px){
+  .cm-home .h-wrap{padding:0 22px}
+  .cm-home .h-hero__title{font-size:clamp(50px,14vw,72px)}
+  .cm-home .h-services,.cm-home.h-cta{padding:80px 0}
+  .cm-home .h-services__head{margin-bottom:28px}
+}
+</style>
+<style id="cm-topnav-css">.cm-topnav{display:none}
+@media (min-width:1025px){
+.cm-topnav{display:flex;align-items:center;gap:34px;margin-left:auto;font-family:"Inter",sans-serif}
+.cm-topnav a{font-size:12px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--e-global-color-dd10148,#3E2922);text-decoration:none;padding:6px 0;border-bottom:1px solid transparent;transition:border-color .4s cubic-bezier(.16,1,.3,1)}
+.cm-topnav a:hover,.cm-topnav a:focus-visible,.cm-topnav a[aria-current="page"]{border-bottom-color:currentColor}
+.cm-topnav a.cm-topnav__cta{background:var(--e-global-color-dd10148,#3E2922);color:var(--e-global-color-text,#F8F4ED);padding:12px 20px;border:1px solid var(--e-global-color-dd10148,#3E2922);transition:opacity .4s cubic-bezier(.16,1,.3,1)}
+.cm-topnav a.cm-topnav__cta:hover,.cm-topnav a.cm-topnav__cta:focus-visible{opacity:.86}
+.elementor-location-header .elementor-element-d497746{display:none}
+}</style>
 </head>
 <body class="home wp-singular page-template page-template-elementor_header_footer page page-id-21 wp-custom-logo wp-embed-responsive wp-theme-hello-elementor theme-hello-elementor woocommerce-no-js theme-default elementor-default elementor-template-full-width elementor-kit-8 elementor-page elementor-page-21">
 
@@ -207,7 +279,8 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 </script>
 				</div>
 				</div>
-				<div class="elementor-element elementor-element-d497746 elementor-view-default elementor-widget elementor-widget-icon" data-id="d497746" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
+				<nav class="cm-topnav" aria-label="Main"><a href="/about/">About</a><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/brand-kits/">Brand Kits</a><a href="/contact/">Contact</a><a class="cm-topnav__cta" href="https://calendly.com/creativemayaa/30min" target="_blank" rel="noopener">Book a call</a></nav>
+<div class="elementor-element elementor-element-d497746 elementor-view-default elementor-widget elementor-widget-icon" data-id="d497746" data-element_type="widget" data-e-type="widget" data-widget_type="icon.default">
 				<div class="elementor-widget-container">
 							<div class="elementor-icon-wrapper">
 			<a class="elementor-icon" href="#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6IjIyMjIiLCJ0b2dnbGUiOmZhbHNlfQ%3D%3D">
@@ -218,81 +291,55 @@ var woocommerce_params = {"ajax_url":"/wp-admin/admin-ajax.php","wc_ajax_url":"/
 				</div>
 				</header>
 				<div data-elementor-type="wp-page" data-elementor-id="21" class="elementor elementor-21" data-elementor-post-type="page">
-				<div class="elementor-element elementor-element-2b1f2fe e-flex e-con-boxed e-con e-parent" data-id="2b1f2fe" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-					<div class="e-con-inner">
-				<div class="elementor-element elementor-element-03bd683 elementor-widget elementor-widget-heading" data-id="03bd683" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">LONDON BASED DESIGN STUDIO</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-4d01db9 elementor-widget elementor-widget-heading" data-id="4d01db9" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">We create functional, intentional brands </br> and visual systems that grow with you. </h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-e2cfe70 elementor-widget elementor-widget-text-editor" data-id="e2cfe70" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									Creative Mayaa Ltd is a UK-registered brand studio creating thoughtful identities, websites, packaging, <br /> and brand collaterals, aligning your brand with your vision and the audience you’re here to serve.								</div>
-				</div>
-				<div class="elementor-element elementor-element-ed80b77 elementor-align-center elementor-mobile-align-center elementor-widget elementor-widget-button" data-id="ed80b77" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
-				<div class="elementor-widget-container">
-									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/services/">
-						<span class="elementor-button-content-wrapper">
-						<span class="elementor-button-icon">
-				<svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-right" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M313.941 216H12c-6.627 0-12 5.373-12 12v56c0 6.627 5.373 12 12 12h301.941v46.059c0 21.382 25.851 32.09 40.971 16.971l86.059-86.059c9.373-9.373 9.373-24.569 0-33.941l-86.059-86.059c-15.119-15.119-40.971-4.411-40.971 16.971V216z"></path></svg>			</span>
-									<span class="elementor-button-text">SEE WHAT WE'VE BUILT</span>
-					</span>
-					</a>
-				</div>
-								</div>
-				</div>
-					</div>
-				</div>
-		<div class="elementor-element elementor-element-7ac5c3d e-flex e-con-boxed e-con e-parent" data-id="7ac5c3d" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-					<div class="e-con-inner">
-		<div class="elementor-element elementor-element-aad1352 e-con-full e-flex e-con e-child" data-id="aad1352" data-element_type="container" data-e-type="container">
-				<div class="elementor-element elementor-element-1049f5b elementor-widget__width-initial elementor-widget elementor-widget-image-carousel" data-id="1049f5b" data-element_type="widget" data-e-type="widget" data-settings="{&quot;slides_to_show&quot;:&quot;1&quot;,&quot;navigation&quot;:&quot;none&quot;,&quot;autoplay_speed&quot;:50,&quot;effect&quot;:&quot;fade&quot;,&quot;autoplay&quot;:&quot;yes&quot;,&quot;pause_on_hover&quot;:&quot;yes&quot;,&quot;pause_on_interaction&quot;:&quot;yes&quot;,&quot;infinite&quot;:&quot;yes&quot;,&quot;speed&quot;:500}" data-widget_type="image-carousel.default">
-				<div class="elementor-widget-container">
-							<div class="elementor-image-carousel-wrapper swiper" role="region" aria-roledescription="carousel" aria-label="Image Carousel" dir="ltr">
-			<div class="elementor-image-carousel swiper-wrapper" aria-live="off">
-								<div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="1 of 10"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="wp-content/uploads/2026/06/Artboard-25.png" alt="Artboard 25" /></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="2 of 10"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="wp-content/uploads/2026/05/Artboard-17.png" alt="Artboard 17" /></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="3 of 10"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="wp-content/uploads/2026/02/Artboard-78.png" alt="Artboard 78" /></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="4 of 10"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="wp-content/uploads/2025/11/sky.png" alt="sky" /></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="5 of 10"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="wp-content/uploads/2026/06/Artboard-26.png" alt="Artboard 26" /></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="6 of 10"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="wp-content/uploads/2026/02/Artboard-72.webp" alt="Artboard 72" /></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="7 of 10"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="wp-content/uploads/2026/02/Artboard-63.png" alt="Artboard 63" /></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="8 of 10"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="wp-content/uploads/2025/11/Artboard-17.png" alt="Artboard 17" /></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="9 of 10"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="wp-content/uploads/2026/03/Artboard-38.png" alt="Artboard 38" /></figure></div><div class="swiper-slide" role="group" aria-roledescription="slide" aria-label="10 of 10"><figure class="swiper-slide-inner"><img decoding="async" class="swiper-slide-image" src="wp-content/uploads/2026/05/Artboard-27.png" alt="Artboard 27" /></figure></div>			</div>
-							
-									</div>
-						</div>
-				</div>
-				</div>
-		<div class="elementor-element elementor-element-ccddf36 e-con-full animated-slow e-flex elementor-invisible e-con e-child" data-id="ccddf36" data-element_type="container" data-e-type="container" data-settings="{&quot;animation&quot;:&quot;fadeIn&quot;}">
-				<div class="elementor-element elementor-element-30a4897 elementor-widget elementor-widget-heading" data-id="30a4897" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">We’re more than a design service, we’re your creative partner, shaping brands with intention and direction. Here’s how we support you.</h2>				</div>
-				</div>
-				<div class="elementor-element elementor-element-26dcc6f animated-slow elementor-invisible elementor-widget elementor-widget-text-editor" data-id="26dcc6f" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInRight&quot;}" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p class="p1">Brand Identity Services</p>								</div>
-				</div>
-				<div class="elementor-element elementor-element-b6e9889 animated-slow elementor-invisible elementor-widget elementor-widget-text-editor" data-id="b6e9889" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInRight&quot;}" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p class="p1">Website Design</p>								</div>
-				</div>
-				<div class="elementor-element elementor-element-503656a animated-slow elementor-invisible elementor-widget elementor-widget-text-editor" data-id="503656a" data-element_type="widget" data-e-type="widget" data-settings="{&quot;_animation&quot;:&quot;fadeInRight&quot;}" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p class="p1">Packaging Services</p>								</div>
-				</div>
-				<div class="elementor-element elementor-element-f2f719f elementor-widget__width-initial elementor-align-left elementor-widget elementor-widget-button" data-id="f2f719f" data-element_type="widget" data-e-type="widget" data-widget_type="button.default">
-				<div class="elementor-widget-container">
-									<div class="elementor-button-wrapper">
-					<a class="elementor-button elementor-button-link elementor-size-sm" href="/services/">
-						<span class="elementor-button-content-wrapper">
-						<span class="elementor-button-icon">
-				<svg aria-hidden="true" class="e-font-icon-svg e-fas-long-arrow-alt-right" viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M313.941 216H12c-6.627 0-12 5.373-12 12v56c0 6.627 5.373 12 12 12h301.941v46.059c0 21.382 25.851 32.09 40.971 16.971l86.059-86.059c9.373-9.373 9.373-24.569 0-33.941l-86.059-86.059c-15.119-15.119-40.971-4.411-40.971 16.971V216z"></path></svg>			</span>
-									<span class="elementor-button-text">VIEW ALL SERVICES</span>
-					</span>
-					</a>
-				</div>
-								</div>
-				</div>
-				</div>
-					</div>
-				</div>
+				<section class="cm-home h-hero" aria-labelledby="h-hero-title">
+  <div class="h-wrap h-hero__grid" data-stagger>
+    <div>
+      <p class="h-eyebrow h-reveal">Brand strategy &middot; Identity &middot; Websites &middot; Packaging</p>
+      <h1 class="h-serif h-hero__title h-reveal" id="h-hero-title">Strategy first. <span>Then everything else.</span></h1>
+      <p class="h-body h-reveal">Creative Mayaa Studio builds brand identities, websites and packaging for founders in beauty, wellness, lifestyle, interiors and hospitality. Every project starts with strategy, so the design has something true to say.</p>
+      <div class="h-actions h-reveal">
+        <a class="h-btn" href="https://calendly.com/creativemayaa/30min" target="_blank" rel="noopener">Book a Walkthrough Call <span aria-hidden="true">&rarr;</span></a>
+        <a class="h-link" href="/portfolio/">See the work <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <p class="h-trust h-reveal">Trusted by founders at <strong>Kore Collective</strong>, <strong>Ihmani Home</strong> and <strong>Fawzy Hotel</strong>, across the UK, the Middle East and beyond.</p>
+    </div>
+    <figure class="h-hero__media h-reveal">
+      <img src="/wp-content/uploads/2026/12/home/mayaa-desk-1200.webp" srcset="/wp-content/uploads/2026/12/home/mayaa-desk-720.webp 720w, /wp-content/uploads/2026/12/home/mayaa-desk-1200.webp 1200w" sizes="(max-width:1024px) 100vw, 42vw" width="1200" height="1500" alt="Mayaa, founder of Creative Mayaa Studio, working at her desk in the studio" fetchpriority="high" decoding="async">
+      <figcaption>Mayaa &middot; Founder &amp; creative director</figcaption>
+    </figure>
+  </div>
+</section>
+		<section class="cm-home h-services" aria-labelledby="h-services-title">
+  <div class="h-wrap">
+    <div class="h-services__head h-reveal">
+      <div>
+        <p class="h-eyebrow">How we work together</p>
+        <h2 class="h-serif" id="h-services-title">Three ways to build a brand that commands its price.</h2>
+      </div>
+      <a class="h-link" href="/services/">Compare packages <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <div class="h-cards" data-stagger>
+      <a class="h-card h-reveal" href="/services/#packages">
+        <p class="h-card__num">01 &middot; Brand identity &amp; website</p>
+        <h3 class="h-serif h-card__name">The Residence</h3>
+        <p class="h-card__line">Your brand and its digital home, designed to work together, from first impression to enquiry.</p>
+        <p class="h-card__price">From $6,500 <span aria-hidden="true">&rarr;</span></p>
+      </a>
+      <a class="h-card h-reveal" href="/services/#packages">
+        <p class="h-card__num">02 &middot; Brand identity &amp; packaging</p>
+        <h3 class="h-serif h-card__name">The Vessel</h3>
+        <p class="h-card__line">An identity and packaging that feel as considered as the product itself.</p>
+        <p class="h-card__price">From $5,000 <span aria-hidden="true">&rarr;</span></p>
+      </a>
+      <a class="h-card h-reveal" href="/services/#packages">
+        <p class="h-card__num">03 &middot; Brand strategy &amp; identity</p>
+        <h3 class="h-serif h-card__name">The Framework</h3>
+        <p class="h-card__line">Clear positioning and a distinctive identity, built to grow with your business.</p>
+        <p class="h-card__price">From $3,000 <span aria-hidden="true">&rarr;</span></p>
+      </a>
+    </div>
+  </div>
+</section>
 		<div class="elementor-element elementor-element-b9c6993 e-flex e-con-boxed e-con e-parent" data-id="b9c6993" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 					<div class="e-con-inner">
 		<div class="elementor-element elementor-element-035c6d9 e-con-full e-flex e-con e-child" data-id="035c6d9" data-element_type="container" data-e-type="container">
@@ -494,129 +541,21 @@ Each kit is sold once. </h2>				</div>
 				</div>
 					</div>
 				</div>
-		<div class="elementor-element elementor-element-bf45a20 e-flex e-con-boxed e-con e-parent" data-id="bf45a20" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
-					<div class="e-con-inner">
-		<div class="elementor-element elementor-element-448805d e-con-full e-flex e-con e-child" data-id="448805d" data-element_type="container" data-e-type="container">
-				<div class="elementor-element elementor-element-b12dcec elementor-widget elementor-widget-text-editor" data-id="b12dcec" data-element_type="widget" data-e-type="widget" data-widget_type="text-editor.default">
-				<div class="elementor-widget-container">
-									<p>BEGIN YOUR STORY</p>								</div>
-				</div>
-				<div class="elementor-element elementor-element-a4ecc8f elementor-widget elementor-widget-heading" data-id="a4ecc8f" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
-				<div class="elementor-widget-container">
-					<h2 class="elementor-heading-title elementor-size-default">Every project begins with a conversation. <br /> 
-Tell us your vision &amp; we'll take it further than you imagined.</h2>				</div>
-				</div>
-				</div>
-		<div class="elementor-element elementor-element-e461ff5 e-con-full e-flex elementor-invisible e-con e-child" data-id="e461ff5" data-element_type="container" data-e-type="container" data-settings="{&quot;motion_fx_motion_fx_scrolling&quot;:&quot;yes&quot;,&quot;sticky&quot;:&quot;top&quot;,&quot;sticky_offset&quot;:1,&quot;sticky_effects_offset&quot;:1,&quot;sticky_anchor_link_offset&quot;:1,&quot;sticky_parent&quot;:&quot;yes&quot;,&quot;animation&quot;:&quot;fadeIn&quot;,&quot;motion_fx_devices&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;],&quot;sticky_on&quot;:[&quot;desktop&quot;,&quot;tablet&quot;,&quot;mobile&quot;]}">
-				<div class="elementor-element elementor-element-833b897 elementor-button-align-center elementor-widget__width-initial elementor-widget-tablet__width-inherit elementor-widget elementor-widget-form" data-id="833b897" data-element_type="widget" data-e-type="widget" data-settings="{&quot;step_next_label&quot;:&quot;Next&quot;,&quot;step_previous_label&quot;:&quot;Previous&quot;,&quot;button_width&quot;:&quot;100&quot;,&quot;step_type&quot;:&quot;number_text&quot;,&quot;step_icon_shape&quot;:&quot;circle&quot;}" data-widget_type="form.default">
-				<div class="elementor-widget-container">
-							<form class="elementor-form" method="post" name="WorkShop">
-			<input type="hidden" name="post_id" value="21"/>
-			<input type="hidden" name="form_id" value="833b897"/>
-			<input type="hidden" name="referer_title" value="Home - Creative Mayaa" />
-
-							<input type="hidden" name="queried_id" value="21"/>
-			
-			<div class="elementor-form-fields-wrapper elementor-labels-">
-								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-name elementor-col-50 elementor-field-required">
-												<label for="form-field-name" class="elementor-field-label elementor-screen-only">
-								Name							</label>
-														<input size="1" type="text" name="form_fields[name]" id="form-field-name" class="elementor-field elementor-size-lg  elementor-field-textual" placeholder="Your Name" required="required">
-											</div>
-								<div class="elementor-field-type-email elementor-field-group elementor-column elementor-field-group-email elementor-col-50 elementor-field-required">
-												<label for="form-field-email" class="elementor-field-label elementor-screen-only">
-								Email							</label>
-														<input size="1" type="email" name="form_fields[email]" id="form-field-email" class="elementor-field elementor-size-lg  elementor-field-textual" placeholder="Your email" required="required">
-											</div>
-								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-field_8180b55 elementor-col-50 elementor-field-required">
-												<label for="form-field-field_8180b55" class="elementor-field-label elementor-screen-only">
-								Business Name							</label>
-														<input size="1" type="text" name="form_fields[field_8180b55]" id="form-field-field_8180b55" class="elementor-field elementor-size-lg  elementor-field-textual" placeholder="Business Name" required="required">
-											</div>
-								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-field_8bf482a elementor-col-50">
-												<label for="form-field-field_8bf482a" class="elementor-field-label elementor-screen-only">
-								IG							</label>
-														<input size="1" type="text" name="form_fields[field_8bf482a]" id="form-field-field_8bf482a" class="elementor-field elementor-size-lg  elementor-field-textual" placeholder="Instagram Handle">
-											</div>
-								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-field_ad84859 elementor-col-50 elementor-field-required">
-												<label for="form-field-field_ad84859" class="elementor-field-label elementor-screen-only">
-								Location							</label>
-														<input size="1" type="text" name="form_fields[field_ad84859]" id="form-field-field_ad84859" class="elementor-field elementor-size-lg  elementor-field-textual" placeholder="Location" required="required">
-											</div>
-								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-field_0ce638d elementor-col-50">
-												<label for="form-field-field_0ce638d" class="elementor-field-label elementor-screen-only">
-								website							</label>
-														<input size="1" type="text" name="form_fields[field_0ce638d]" id="form-field-field_0ce638d" class="elementor-field elementor-size-lg  elementor-field-textual" placeholder="Website">
-											</div>
-								<div class="elementor-field-type-select elementor-field-group elementor-column elementor-field-group-field_6e83fac elementor-col-50 elementor-field-required">
-												<label for="form-field-field_6e83fac" class="elementor-field-label elementor-screen-only">
-								How							</label>
-								<div class="elementor-field elementor-select-wrapper remove-before ">
-			<div class="select-caret-down-wrapper">
-				<svg aria-hidden="true" class="e-font-icon-svg e-eicon-caret-down" viewBox="0 0 571.4 571.4" xmlns="http://www.w3.org/2000/svg"><path d="M571 393Q571 407 561 418L311 668Q300 679 286 679T261 668L11 418Q0 407 0 393T11 368 36 357H536Q550 357 561 368T571 393Z"></path></svg>			</div>
-			<select name="form_fields[field_6e83fac]" id="form-field-field_6e83fac" class="elementor-field-textual elementor-size-lg" required="required">
-									<option value="Pinterest">Pinterest</option>
-									<option value="Instagram">Instagram</option>
-									<option value="Referral">Referral</option>
-									<option value="Google">Google</option>
-									<option value="Other">Other</option>
-									<option value="How did you hear about us?">How did you hear about us?</option>
-							</select>
-		</div>
-						</div>
-								<div class="elementor-field-type-select elementor-field-group elementor-column elementor-field-group-field_0c4cd88 elementor-col-50 elementor-field-required">
-												<label for="form-field-field_0c4cd88" class="elementor-field-label elementor-screen-only">
-								Type							</label>
-								<div class="elementor-field elementor-select-wrapper remove-before ">
-			<div class="select-caret-down-wrapper">
-				<svg aria-hidden="true" class="e-font-icon-svg e-eicon-caret-down" viewBox="0 0 571.4 571.4" xmlns="http://www.w3.org/2000/svg"><path d="M571 393Q571 407 561 418L311 668Q300 679 286 679T261 668L11 418Q0 407 0 393T11 368 36 357H536Q550 357 561 368T571 393Z"></path></svg>			</div>
-			<select name="form_fields[field_0c4cd88]" id="form-field-field_0c4cd88" class="elementor-field-textual elementor-size-lg" required="required">
-									<option value="Brand Strategy / Brand Identity Design">Brand Strategy / Brand Identity Design</option>
-									<option value="Web Design">Web Design</option>
-									<option value="Product Packaging ">Product Packaging </option>
-									<option value="Unsure, i need your guidance">Unsure, i need your guidance</option>
-									<option value="What service are you most interested in ?">What service are you most interested in ?</option>
-							</select>
-		</div>
-						</div>
-								<div class="elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-field_054ae11 elementor-col-100 elementor-field-required">
-					<textarea class="elementor-field-textual elementor-field  elementor-size-lg" name="form_fields[field_054ae11]" id="form-field-field_054ae11" rows="4" placeholder="Tell us more about your business. Briefly describe your product or service." required="required"></textarea>				</div>
-								<div class="elementor-field-type-textarea elementor-field-group elementor-column elementor-field-group-field_659b254 elementor-col-100 elementor-field-required">
-					<textarea class="elementor-field-textual elementor-field  elementor-size-lg" name="form_fields[field_659b254]" id="form-field-field_659b254" rows="4" placeholder="What do you need help with and are you hoping we achieve together? " required="required"></textarea>				</div>
-								<div class="elementor-field-type-select elementor-field-group elementor-column elementor-field-group-field_13b1542 elementor-col-100 elementor-field-required">
-												<label for="form-field-field_13b1542" class="elementor-field-label elementor-screen-only">
-								Budget							</label>
-								<div class="elementor-field elementor-select-wrapper remove-before ">
-			<div class="select-caret-down-wrapper">
-				<svg aria-hidden="true" class="e-font-icon-svg e-eicon-caret-down" viewBox="0 0 571.4 571.4" xmlns="http://www.w3.org/2000/svg"><path d="M571 393Q571 407 561 418L311 668Q300 679 286 679T261 668L11 418Q0 407 0 393T11 368 36 357H536Q550 357 561 368T571 393Z"></path></svg>			</div>
-			<select name="form_fields[field_13b1542]" id="form-field-field_13b1542" class="elementor-field-textual elementor-size-lg" required="required">
-									<option value="$2500 - $3500">$2500 - $3500</option>
-									<option value="$3500 - $5000">$3500 - $5000</option>
-									<option value="Not sure yet, i would like to talk about investment on the call">Not sure yet, i would like to talk about investment on the call</option>
-									<option value=""></option>
-									<option value="Which investment range feels most aligned with you? Our branding packages start at $2500 USD">Which investment range feels most aligned with you? Our branding packages start at $2500 USD</option>
-							</select>
-		</div>
-						</div>
-								<div class="elementor-field-type-text elementor-field-group elementor-column elementor-field-group-field_a95beab elementor-col-100 elementor-field-required">
-												<label for="form-field-field_a95beab" class="elementor-field-label elementor-screen-only">
-								When							</label>
-														<input size="1" type="text" name="form_fields[field_a95beab]" id="form-field-field_a95beab" class="elementor-field elementor-size-lg  elementor-field-textual" placeholder="When are you hoping to begin your project?" required="required">
-											</div>
-								<div class="elementor-field-group elementor-column elementor-field-type-submit elementor-col-100 e-form__buttons">
-					<button class="elementor-button elementor-size-md elementor-animation-grow" type="submit">
-						<span class="elementor-button-content-wrapper">
-																						<span class="elementor-button-text">SUBMIT INQUIRY</span>
-													</span>
-					</button>
-				</div>
-			</div>
-		</form>
-						</div>
-				</div>
-				</div>
-					</div>
-				</div>
+		<section class="cm-home h-cta" aria-labelledby="h-cta-title">
+  <div class="h-wrap h-cta__grid">
+    <div class="h-reveal">
+      <p class="h-eyebrow">Begin your story</p>
+      <h2 class="h-serif" id="h-cta-title">Every project begins with a conversation.</h2>
+    </div>
+    <div class="h-reveal">
+      <p class="h-body">Tell us where your business is today and where you&rsquo;d like it to go. We take on two brand projects a month, so each one gets our full attention.</p>
+      <div class="h-actions">
+        <a class="h-btn" href="https://calendly.com/creativemayaa/30min" target="_blank" rel="noopener">Book a Walkthrough Call <span aria-hidden="true">&rarr;</span></a>
+        <a class="h-btn h-btn--outline" href="https://vela-studio.net/intake/OGFQc4JPlwSEVPl7oUY651g4diO2" target="_blank" rel="noopener">Send a project enquiry <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+</section>
 				</div>
 				<div data-elementor-type="footer" data-elementor-id="611" class="elementor elementor-611 elementor-location-footer" data-elementor-post-type="elementor_library">
 			<div class="elementor-element elementor-element-54dd698 e-con-full e-flex e-con e-parent" data-id="54dd698" data-element_type="container" data-e-type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
@@ -919,5 +858,14 @@ const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(
 </script>
 
 <script src="/cm-fixes.js" defer></script>
+<script id="cm-home-js">(function(){
+var reduce=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+[].forEach.call(document.querySelectorAll('.cm-home [data-stagger]'),function(g){var i=0;[].forEach.call(g.querySelectorAll('.h-reveal'),function(c){c.style.setProperty('--d',(i++*120)+'ms');});});
+var els=[].slice.call(document.querySelectorAll('.cm-home .h-reveal'));
+function show(e){e.classList.add('is-in');}
+if(reduce||!('IntersectionObserver' in window)){els.forEach(show);return;}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){show(e.target);io.unobserve(e.target);}});},{rootMargin:'0px 0px -6% 0px'});
+els.forEach(function(e){io.observe(e);});
+})();</script>
 </body>
 </html>
